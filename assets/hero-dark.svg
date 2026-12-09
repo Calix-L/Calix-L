@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="224" viewBox="0 0 960 224" fill="none">
+  <defs>
+    <linearGradient id="bg-dark" x1="0" y1="0" x2="960" y2="224" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="55%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#1A1426"/>
+    </linearGradient>
+    <radialGradient id="glow-crimson" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(830 52) rotate(135) scale(310 220)">
+      <stop offset="0%" stop-color="#C81E45" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#8F1329" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0B1120" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-indigo" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(650 205) rotate(-25) scale(340 180)">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#1D4ED8" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0B1120" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent-line" x1="48" y1="0" x2="540" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E11D48"/>
+      <stop offset="45%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="wave-stroke" x1="590" y1="112" x2="928" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="28%" stop-color="#60A5FA" stop-opacity="0.72"/>
+      <stop offset="65%" stop-color="#A78BFA" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#FB7185" stop-opacity="0.2"/>
+    </linearGradient>
+    <linearGradient id="ring-stroke" x1="710" y1="24" x2="890" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F43F5E" stop-opacity="0.38"/>
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.12"/>
+    </linearGradient>
+    <pattern id="dot-grid-dark" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#94A3B8" fill-opacity="0.14"/>
+    </pattern>
+    <clipPath id="clip-dark">
+      <rect x="0.5" y="0.5" width="959" height="223" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip-dark)">
+    <!-- Canvas -->
+    <rect width="960" height="224" fill="url(#bg-dark)"/>
+    <rect width="960" height="224" fill="url(#dot-grid-dark)"/>
+    <rect width="960" height="224" fill="url(#glow-crimson)"/>
+    <rect width="960" height="224" fill="url(#glow-indigo)"/>
+
+    <!-- Subtle top accent bar -->
+    <rect x="0" y="0" width="960" height="2.5" fill="url(#accent-line)"/>
+
+    <!-- Right-side architectural motif: orbital alignment + subtle waveform -->
+    <g opacity="0.92">
+      <circle cx="806" cy="112" r="96" stroke="url(#ring-stroke)" stroke-width="1" stroke-dasharray="4 6"/>
+      <circle cx="806" cy="112" r="66" stroke="url(#ring-stroke)" stroke-width="1"/>
+      <circle cx="806" cy="112" r="36" stroke="#94A3B8" stroke-opacity="0.18" stroke-width="1"/>
+      <line x1="650" y1="112" x2="930" y2="112" stroke="#94A3B8" stroke-opacity="0.12" stroke-width="1"/>
+      <line x1="806" y1="22" x2="806" y2="202" stroke="#94A3B8" stroke-opacity="0.12" stroke-width="1"/>
+
+      <!-- Smooth clinical / alignment waveform -->
+      <path d="M598 112 C622 112, 634 112, 650 112 C660 112, 666 102, 673 102 C680 102, 686 122, 694 122 C703 122, 709 76, 718 76 C727 76, 734 146, 744 146 C754 146, 761 92, 771 92 C780 92, 788 126, 798 126 C808 126, 816 64, 826 64 C836 64, 845 142, 855 142 C865 142, 873 102, 885 102 C896 102, 904 112, 926 112" stroke="url(#wave-stroke)" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+
+      <!-- Node anchors -->
+      <circle cx="718" cy="76" r="3.2" fill="#60A5FA"/>
+      <circle cx="718" cy="76" r="7" fill="#60A5FA" fill-opacity="0.16"/>
+      <circle cx="826" cy="64" r="3.5" fill="#F43F5E"/>
+      <circle cx="826" cy="64" r="8" fill="#F43F5E" fill-opacity="0.18"/>
+      <circle cx="771" cy="92" r="2.8" fill="#A78BFA"/>
+      <circle cx="855" cy="142" r="2.8" fill="#38BDF8"/>
+    </g>
+
+    <!-- Eyebrow Pill -->
+    <rect x="48" y="34" width="334" height="26" rx="13" fill="#1E293B" fill-opacity="0.78" stroke="#334155" stroke-width="1"/>
+    <circle cx="64" cy="47" r="3.5" fill="#F43F5E"/>
+    <text x="76" y="51" fill="#CBD5E1" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.9">M.S. STUDENT · EAST CHINA NORMAL UNIV.</text>
+
+    <!-- Name + Handle -->
+    <text x="48" y="108" fill="#F8FAFC" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="-0.8">Calix Lin</text>
+    <text x="222" y="106" fill="#64748B" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="500">@Calix-L</text>
+
+    <!-- Tagline -->
+    <text x="48" y="142" fill="#CBD5E1" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="500" letter-spacing="0.1">LLM Post-Training  ·  Alignment  ·  Medical Multimodal AI</text>
+
+    <!-- Hairline rule -->
+    <line x1="48" y1="164" x2="540" y2="164" stroke="url(#accent-line)" stroke-opacity="0.65" stroke-width="1"/>
+
+    <!-- Footer tags -->
+    <text x="48" y="189" fill="#94A3B8" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="500">SFT &amp; RLHF Pipelines   /   Agentic Benchmarks   /   Kaggle Expert (Top 1%)</text>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="0.5" y="0.5" width="959" height="223" rx="16" stroke="#334155" stroke-opacity="0.7" stroke-width="1"/>
+</svg>
